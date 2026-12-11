@@ -32,6 +32,7 @@ The whole site is a single `index.html` file (HTML, CSS and a little JavaScript)
 
 ## More I've built
 
+- [AI employee: seasonal catalog agent](https://github.com/kashish11-lgtm/ecommerce-seasonal-catalog-enrichment): an open-source agent that updates listings for seasons, events and sales, with human approval before any change
 - [LinkedIn Automation Playbook](https://kashish11-lgtm.github.io/LinkedIn-Automation-Playbook/): a 9-step playbook with Claude prompts for optimising a LinkedIn profile
 - All my projects: [github.com/kashish11-lgtm](https://github.com/kashish11-lgtm)
 
