@@ -144,6 +144,13 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute);text-align:ce
 .ic{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;font-weight:800;font-size:20px;margin-bottom:14px}
 .aic p{color:var(--mute);font-size:15.5px;margin:8px 0 12px}
 .aic b{font-size:14px;color:var(--brick)}
+.bhead{margin:40px 0 16px;font-size:22px}
+.bcard{display:block;text-decoration:none;color:inherit}
+.bcard p{color:var(--mute);font-size:15.5px;margin:8px 0 12px}
+.bcard b{font-size:14px;color:var(--brick)}
+.bcard:hover{border-color:var(--brick)}
+.bmore{margin:16px 0 0;font-weight:700}
+.bmore a{color:var(--brick)}
 .ocard{display:flex;flex-direction:column}
 .ocard h3{font-size:clamp(24px,2.6vw,32px);margin:14px 0 10px}
 .ocard ul{margin:4px 0 22px}
@@ -187,6 +194,7 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute);text-align:ce
       <div class="ctas">
         <a class="btn solid book" href="https://calendly.com/kashishgangesaria11/30min">Book a 30-min call</a>
         <a class="btn" href="https://www.linkedin.com/in/kashish-gangesaria-20778b111/">LinkedIn</a>
+        <a class="btn" href="https://github.com/kashish11-lgtm">GitHub</a>
         <a class="btn" href="#work">Hire me or work with me</a>
       </div>
     </div>
@@ -245,6 +253,9 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute);text-align:ce
   <h2>How I use AI to grow faster</h2>
   <p class="lede">AI isn't a side project for me. It's how I find gaps, make content and track the business every day.</p>
   <div class="grid3" id="aig"></div>
+  <h3 class="bhead">Things I've built with Claude</h3>
+  <div class="grid3" id="builds"></div>
+  <p class="bmore"><a href="https://github.com/kashish11-lgtm">See everything on GitHub →</a></p>
 </div></section>
 
 <section class="band" id="work" style="background:var(--deep);color:#efebe6"><div class="wrap">
@@ -319,12 +330,14 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute);text-align:ce
     <div class="ctas">
       <a class="btn solid book" id="calbtn" href="https://calendly.com/kashishgangesaria11/30min">Book a slot on my calendar</a>
       <a class="btn" href="https://www.linkedin.com/in/kashish-gangesaria-20778b111/">Message me on LinkedIn</a>
+      <a class="btn" href="https://github.com/kashish11-lgtm">See my builds on GitHub</a>
     </div>
     <ul class="clist">
       <li><span>Email</span><a href="mailto:kashishgangesaria11@gmail.com">kashishgangesaria11@gmail.com</a></li>
       <li><span>UAE</span><b>+971 55 197 7475</b></li>
       <li><span>India</span><b>+91 96092 31769</b></li>
       <li><span>Profile</span><a href="https://kashish11-lgtm.github.io">kashish11-lgtm.github.io</a></li>
+      <li><span>GitHub</span><a href="https://github.com/kashish11-lgtm">github.com/kashish11-lgtm</a></li>
       <li><span>Based in</span><b>Dubai, UAE</b></li>
     </ul>
   </div>
@@ -442,6 +455,11 @@ const str = [
   ["Seller & partner ecosystems","9K+ sellers onboarded, active rate 26% → 74%, Voice of Seller, GenAI content adoption, compliance.","var(--pink)"],
   ["Operations and teams","In-stock 32% → 85% across 1,000+ dark stores, a team of 18, 21 hires, and retained through restructuring.","var(--violet)"]
 ];
+// Add new builds here: [title, what it is, link, link label]
+const builds = [
+  ["This profile website","My digital profile and CV, designed and coded with Claude and published on GitHub Pages.","https://kashish11-lgtm.github.io/","View site"],
+  ["LinkedIn Automation Playbook","A 9-step playbook with copy-paste Claude prompts that turns a LinkedIn profile into one recruiters shortlist.","https://kashish11-lgtm.github.io/LinkedIn-Automation-Playbook/","Open playbook"]
+];
 const ai = [
   ["◔","var(--blue)","AI dashboards & automation","Built Claude-powered dashboards and automations that track GMV, pricing vs Amazon, stock and seller performance.","Saves 1–2 hours a day"],
   ["⌕","var(--violet)","AI-led competitive intelligence","Regional competitive intelligence on Amazon, Trendyol and Temu, plus SQL gap analyses and zero-result search mining.","Scaled the catalog to 180K+ SKUs"],
@@ -469,6 +487,7 @@ $('cats').innerHTML = cats.map(c=>`<div class="card cat"><h3>${c.h}</h3><div cla
 const regions = [["UAE","Noon, Electronics & Home"],["Saudi Arabia","Noon, Electronics"],["India","Amazon, Zepto, B2B"],["MENA","Amazon EU2MENA corridor"],["Europe","Amazon EU sellers"],["Australia","Amazon EU2AU corridor"],["United States","Amazon EU2US"]];
 $('regions').innerHTML = regions.map(r=>`<div><b>${r[0]}</b><span>${r[1]}</span></div>`).join('');
 $('str').innerHTML = str.map((s,i)=>`<div class="card str"><div class="n">Strength ${i+1}</div><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('');
+$('builds').innerHTML = builds.map(x=>`<a class="card bcard" href="${x[2]}"><h3>${x[0]}</h3><p>${x[1]}</p><b>${x[3]} →</b></a>`).join('');
 $('aig').innerHTML = ai.map((a,i)=>`<div class="card aic"><div class="ic" style="background:${i%2?'var(--ink)':'var(--brick)'};color:var(--bg)">${a[0]}</div><h3>${a[2]}</h3><p>${a[3]}</p><b>${a[4]}</b></div>`).join('');
 $('svc').innerHTML = svc.map((s,i)=>`<article class="card sv" data-f="${s.f}"><div class="ic" style="background:${i%2?'var(--ink)':'var(--brick)'};color:var(--bg)">${s.i}</div><h3>${s.h}</h3><p>${s.d}</p><ul>${s.b.map(x=>`<li>${x}</li>`).join('')}</ul><div class="proof">${s.p}</div></article>`).join('');
 const fb = document.querySelectorAll('.filters button');
