@@ -820,7 +820,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                 Pick who you are to highlight the services that fit.
               </p>
             </div>
-            <span id="service-count" class="font-mono text-mono-sm text-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Showing 12 services</span>
+            <span id="service-count" class="font-mono text-mono-sm text-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Showing 14 services</span>
           </div>
 
           <!-- Filter Chips -->
@@ -839,6 +839,9 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </button>
             <button type="button" data-filter="bank" aria-pressed="false" class="service-filter px-4 py-2 rounded-full bg-surface-container text-on-surface-variant font-body text-label-lg hover:bg-surface-container-high hover:text-on-surface transition-colors duration-state-change ease-state-change">
               <span data-design-text-token="label-lg">I'm a bank or BNPL</span>
+            </button>
+            <button type="button" data-filter="ai" aria-pressed="false" class="service-filter px-4 py-2 rounded-full bg-surface-container text-on-surface-variant font-body text-label-lg hover:bg-surface-container-high hover:text-on-surface transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">I need AI automation</span>
             </button>
           </div>
 
@@ -938,6 +941,22 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                 <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Onboarding, activation, Voice of Seller loops, and seller-facing visibility tools.</p>
               </div>
               <span class="font-mono text-mono-sm text-primary" data-design-text-token="mono-sm">Proof: 9K+ sellers, active 26% → 74%</span>
+            </article>
+
+            <article data-audience="ai brand seller marketplace" class="service-card h-full p-6 rounded-lg bg-surface-container-lowest flex flex-col justify-between gap-3">
+              <div class="flex flex-col gap-1.5">
+                <h4 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Custom AI agents &amp; automation builds</h4>
+                <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">I design and build Claude-based agents that handle e-commerce workflows end to end — catalog enrichment, selection, pricing, cataloging — so your team stops doing it by hand.</p>
+              </div>
+              <span class="font-mono text-mono-sm text-primary" data-design-text-token="mono-sm">Proof: Open-source agents live on GitHub</span>
+            </article>
+
+            <article data-audience="ai brand seller marketplace" class="service-card h-full p-6 rounded-lg bg-surface-container-lowest flex flex-col justify-between gap-3">
+              <div class="flex flex-col gap-1.5">
+                <h4 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">AI automation strategy for your team</h4>
+                <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Not sure where AI fits in your ops? I map the repetitive, judgement-light parts of your workflow and show you what to automate first and how.</p>
+              </div>
+              <span class="font-mono text-mono-sm text-primary" data-design-text-token="mono-sm">Proof: Built &amp; shipped 3+ agents in production</span>
             </article>
           </div>
         </div>
